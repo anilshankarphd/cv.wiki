@@ -1,0 +1,1 @@
+(copy left) Anil Shankar, Ph.D., Quantitative User (Experience) Researcher with a specialized in the evaluation of interactive AI/ML apps
